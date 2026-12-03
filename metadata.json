@@ -1,0 +1,8 @@
+{
+  "name": "WainSzn",
+  "description": "WainSzn — Walk As Individuals Naturally. Bold Naija streetwear drop with WhatsApp and Paystack ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
